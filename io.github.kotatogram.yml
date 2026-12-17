@@ -114,8 +114,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/systemd/systemd.git
-        commit: 63511d7283d7d0e2a2fc28075481afaf1a7be8f5
-        tag: v262.2
+        commit: 43cffb16c8aa4da3a4511c8636e3ec925fab15c3
+        tag: v263
         x-checker-data:
           type: json
           url: https://api.github.com/repos/systemd/systemd/releases/latest
